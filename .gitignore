@@ -25,9 +25,3 @@ credentials*
 *.pem
 *.key
 
-# Только локальные файлы
-/README.md
-/tests/
-/scripts/
-/pytest.ini
-/requirements-dev.txt
