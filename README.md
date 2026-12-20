@@ -119,3 +119,14 @@ curl --fail http://127.0.0.1:8000/predict \
 pip install -r requirements-tests.txt
 pytest
 ```
+
+## Streamlit
+
+```bash
+pip install -r requirements-streamlit.txt
+streamlit run app.py
+```
+
+В examples лежат два CSV по 200 прогнозов на тестовых данных за 21 марта и 17 сентября 2026 года. Приложение открывает их без S3 и API
+
+Для сравнения своих выборок загрузите базовый и новый CSV в боковой панели. Одна строка соответствует одному прогнозу, столбец prediction выбирается автоматически
