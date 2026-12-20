@@ -112,3 +112,10 @@ curl --fail http://127.0.0.1:8000/predict \
 После настройки S3 и установки зависимостей выполнить все ячейки [03_mlflow.ipynb](notebooks/03_mlflow.ipynb)
 
 Ноутбук сравнивает два варианта RandomForest на одном разбиении по listing_id и сохраняет параметры, метрики и обученные Pipeline в artifacts/mlruns
+
+## Тесты
+
+```bash
+pip install -r requirements-tests.txt
+pytest
+```
